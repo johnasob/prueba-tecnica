@@ -1,0 +1,44 @@
+.modal-delete__container{
+  padding: 2rem;
+}
+.modal-delete__title{
+  color: var(--font-color-1);
+  text-align: center;
+  font-weight: 600;
+}
+.modal-delete__actions{
+  display: flex;
+  padding: 2rem;
+  justify-content: space-around;
+}
+.modal-delete__button{
+  border: none;
+  border-radius: 20px;
+  background-color: transparent;
+  font-weight: 700;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  transition: transform 0.4s ease;
+}
+.modal-delete__button:hover{
+  transform: scale(1.025);
+}
+.modal-delete__button--cancel{
+  border:3px solid var(--btn-cancel);
+  color: var(--btn-cancel);
+}
+.modal-delete__button--cancel:hover{
+  border:none;
+  color: white;
+  background: var(--btn-cancel);
+}
+.modal-delete__button--confirm{
+  border:3px solid var(--btn-confirm);
+  color: var(--btn-confirm);
+}
+.modal-delete__button--confirm:hover{
+  border:none;
+  color: white;
+  background: var(--btn-confirm);
+}
+

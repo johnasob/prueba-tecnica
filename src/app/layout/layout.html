@@ -1,0 +1,24 @@
+<header>
+    <nav>
+        <div class="navbar">
+            <div class="nav-left">
+                <a routerLink="/home">Inicio</a>
+                <a routerLink="/proyectos">Proyectos</a>
+            </div>
+
+            <div class="nav-center">
+                <a routerLink="/home">Innclod</a>
+            </div>
+
+            <div class="nav-right">
+                @if (loggedUserName == '') {
+                <button class="btn-start" type="button" routerLink="/login">Iniciar sesion</button>
+                } @else{
+                <button class="btn-logged" type="button">{{loggedUserName}}</button>
+                <button class="btn-logoff" (click)="onLogoff()" type="button">Cerrar sesion</button>
+                }
+            </div>
+        </div>
+    </nav>
+</header>
+<router-outlet></router-outlet>

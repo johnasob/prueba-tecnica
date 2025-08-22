@@ -1,0 +1,8 @@
+* {
+    background-color: var(--font-color-1);
+    height: 100vh;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

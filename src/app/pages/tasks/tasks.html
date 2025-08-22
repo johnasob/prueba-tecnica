@@ -1,0 +1,43 @@
+<div class="tasks">
+  <div class="tasks-header">
+    <h2 class="tasks__title">Proyecto: {{title}}</h2>
+    <div class="tasks-header__add button button--add" title="Agregar un proyecto nuevo" (click)="openModalCreate()">
+        <mat-icon class="button__icon">library_add</mat-icon>
+        <span class="button__text">Agregar Tarea</span>
+    </div>
+  </div>
+
+
+  <h3 class="tasks__subtitle">Tareas:</h3>
+  <div class="tasks__body">
+    <div
+      class="task-card"
+      [ngClass]="{
+        'task-card--complete': task.completed,
+        'task-card--incomplete': !task.completed
+      }"
+      *ngFor="let task of tasks">
+      <mat-icon
+        class="task-card__icon task-card__icon--delete"
+        title="Eliminar Tarea"
+        (click)="openModalDeleteTask(task.id)">
+          close
+      </mat-icon>
+      <div class="task-card__main">
+        <div class="task-card__state">
+          <mat-icon class="task-card__state-icon">
+          {{ task.completed ? 'check_circle' : 'highlight_off' }}
+          </mat-icon>
+          <h4>{{ task.completed ? 'Completada' : 'Incompleta' }}</h4>
+        </div>
+        <h3 class="task-card__title">{{task.title}}</h3>
+      </div>
+      <mat-icon
+        class="task-card__icon task-card__icon--edit"
+        title="Editar tarea"
+        (click)="openModalEdit(task.id)">
+        edit
+      </mat-icon>
+    </div>
+  </div>
+</div>

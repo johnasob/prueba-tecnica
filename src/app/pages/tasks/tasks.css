@@ -1,0 +1,136 @@
+.tasks {
+  display: flex;
+  flex-direction: column;
+  height: 100%!important;
+  max-height: calc(100vh - 4rem);
+  padding: 0rem;
+  background: var(--bg-task-page);
+}
+.tasks-header{
+  padding: 0.5rem 5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+@media (max-width: 640px) {
+  .tasks-header{
+    padding: 0.25rem 2.5rem;
+  }
+}
+.button{
+  display: flex;
+  justify-content: center;
+}
+.button{
+  display: flex;
+  justify-content: center;
+  transition: transform 0.4s ease;
+}
+.button:hover{
+  transform: scale(1.1);
+}
+@media (max-width: 640px) {
+  .button__text {
+    display: none;
+  }
+  .task-header__title{
+    font-size: 1.4rem;
+  }
+}
+.tasks__title{
+  text-align: center;
+  padding: 0.25rem;
+}
+.tasks__subtitle{
+  color: var(--font-color-3);
+  padding: 0rem 5rem;
+}
+.tasks__body {
+  padding: 5rem;
+  padding-top: 1rem;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 5rem;
+}
+@media (max-width: 1024px) {
+  .tasks__body {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+      gap: 1rem 2.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .tasks__body {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+}
+.task-card {
+  border: none;
+  border-radius: 16px;
+  padding: 1.5rem;
+  position: relative;
+  min-width: 5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  color: var(--font-color-1);
+  transition: transform 0.4s ease;
+  justify-content: space-between;
+}
+.task-card--complete{
+  background-color: var(--bg-verde-pastel);
+}
+.task-card--incomplete{
+  background-color: var(--bg-rojo-pastel);
+}
+.task-card:hover{
+  background-color: var(--bg-color-ligth-hover);
+  cursor: pointer;
+  transform: scale(1.025);
+
+}
+.task-card__icon{
+  font-weight: 500;
+  text-align: right;
+  font-size: 1.1rem;
+  color: var(--font-color-2);
+  transition: transform 0.4s ease;
+}
+.task-card__icon:hover{
+  font-weight: 900;
+}
+.task-card__icon--delete,.task-card__icon--edit{
+  position: absolute;
+  cursor: pointer;
+}
+.task-card__icon--delete {
+  top: 0.5rem;
+  right: 0.5rem;
+}
+.task-card__icon--edit {
+  bottom: 0.5rem;
+  right: 0.5rem;
+}
+.task-card__main{
+ display: flex;
+ flex-direction: column;
+}
+
+.task-card__title {
+  font-weight: lighter;
+  margin-bottom: 8px;
+  text-align: left;
+  justify-content: center;
+  width: 80%;
+}
+.task-card__state{
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 1rem;
+  gap: 2px;
+}

@@ -1,0 +1,29 @@
+<div class="form-container">
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <div class="form-body">
+      <h1 class="form-title">Edición de {{ typeEdition ? 'el proyecto seleccionado' : 'la tarea seleccionada' }}</h1>
+      <div class="title-container">
+        <label for="title-input">Título:</label>
+        <input id="title-input" class="title-input" type="text" formControlName="title" maxlength="60"  title="Titulo de {{typeEdition ? 'del proyecto' : 'de la tarea'}}"/>
+      </div>
+
+      <ng-container *ngIf="typeEdition; else taskForm">
+        <div class="description-container">
+          <label for="description-input">Descripción:</label>
+          <textarea id="description-input" class="description-input" formControlName="description" maxlength="200"></textarea>
+        </div>
+      </ng-container>
+
+      <ng-template #taskForm>
+        <div class="state-container">
+          <label for="state-input">Completado:</label>
+          <mat-checkbox formControlName="state" class="state-input" id="state-input" title="Click para modificar estado de la tarea"></mat-checkbox>
+        </div>
+      </ng-template>
+    </div>
+    <div class="modal-edit__actions">
+      <button class="button-save" type="submit" [disabled]="form.invalid" title="Guardar cambios">GUARDAR</button >
+    </div>
+  </form>
+
+</div>

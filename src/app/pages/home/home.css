@@ -1,0 +1,55 @@
+.home-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-height: calc(100vh - 4rem);
+  padding: 40px;
+  background-color: var(--bg-fondo);
+
+}
+
+.home-texto {
+  max-width: 600px;
+  margin-right: 50px;
+
+}
+
+.home-texto h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.home-texto p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: white;
+
+}
+
+.home-texto button {
+    align-items: center;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #f3cf73;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+  font: bold;
+  display: block;      /* lo convierte en bloque */
+  margin: 0 auto;
+
+}
+
+.home-texto button:hover {
+  background-color: #c09a3b;
+
+}
+
+.home-imagen img {
+  width: 600px;
+  height: auto;
+  border-radius: 12px;
+}

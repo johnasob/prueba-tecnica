@@ -1,0 +1,35 @@
+<div class="projects">
+  <div class="projects-header">
+    <div
+      class="projects-header__refresh button button--refresh"
+      title="Volver a datos por defecto"
+      (click)="refreshData()">
+        <mat-icon class="button__icon">refresh</mat-icon>
+        <span class="button__text">Reinciar Datos</span>
+    </div>
+    <h1 class="projects-header__title">Lista de proyectos</h1>
+    <div class="projects-header__add button button--add" title="Agregar un proyecto nuevo" (click)="openModalCreate()">
+        <mat-icon class="button__icon">library_add</mat-icon>
+        <span class="button__text">Agregar proyecto</span>
+    </div>
+  </div>
+
+  <div class="projects__body" *ngIf="projects.length > 0">
+    <div
+    class="project-card"
+    *ngFor="let project of projects"
+    title="Ver Tareas del Proyecto">
+      <mat-icon class="project-card__icon project-card__icon--delete" title="Eliminar Projecto" (click)="openModalDelete(project.id)">close</mat-icon>
+      <div
+        class="project-card__main"
+        (click)="onClickCard(project.id, project.name)">
+        <h2 class="project-card__title">{{project.name}}</h2>
+        <p class="project-card__description"><i class="fa-regular fa-comment-dots"></i> {{project.company.catchPhrase}}</p>
+      </div>
+      <mat-icon class="project-card__icon project-card__icon--edit" title="Editar proyecto" (click)="openModalEdit(project.id)">edit</mat-icon>
+    </div>
+  </div>
+  <div *ngIf="projects.length === 0" class="proyectos-vacios">
+    <h4>No hay proyectos por mostrar</h4>
+  </div>
+</div>

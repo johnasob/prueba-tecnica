@@ -1,0 +1,72 @@
+.form-container{
+  padding: 1.5rem;
+  color: var(--font-color-1);
+}
+.form-body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+}
+.form-title{
+  width: 100%;
+  text-align: center;
+}
+.title-container{
+  padding-top: 2rem;
+}
+.title-container,.description-container {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 1rem;
+  width: 80%;
+}
+
+.title-container label {
+  font-weight: 400;
+  color: var(--font-color-3);
+  padding: 0.1rem 0rem;
+}
+
+.title-input,.description-input {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: 2px solid var(--border-2);
+  border-radius: 8px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.title-input:focus {
+  outline: none;
+  font-weight: 7600;
+  border-color: var(--font-color-1);
+  box-shadow: 0 0 6px var(--font-color-1);
+}
+.state-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-bottom: 1rem;
+}
+.modal-edit__actions{
+  display: flex;
+  justify-content: right;
+}
+.button-save{
+  border: none;
+  background: var(--font-color-1);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px 15px;
+}
+.button-save:hover{
+  background: var(--font-color-1-h);
+}
+.button-save:disabled,button:disabled {
+  background: var(--border-1);
+  color: var(--border-3);
+  cursor: not-allowed;
+  opacity: 0.7;
+}

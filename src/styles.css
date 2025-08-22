@@ -1,0 +1,45 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Gt america standard', sans-serif;
+}
+
+img {
+    width: 100%;
+}
+
+:root {
+  --font-color-1: #45193b;
+  --font-color-1-h:#66375c;
+  --font-color-2: #3f3f3f;
+  --font-color-3: #606060;
+  --border-1: #ccc;
+  --border-2: #999;
+  --border-3: #666;
+  --border-project-card: #e85968;
+  --color-project-icons:#555;
+  --bg-color: #906090;
+  --bg-color-ligth: #eedbee;
+  --bg-color-ligth-hover: #ddd6dd;
+  --bg-verde-pastel:#e5edff;
+  --bg-rojo-pastel:#ffe6d5;
+  --bg-fondo:#ed4a60;
+  --bg-modal:#f7f6f1;
+  --bg-project-card:#fef2f2;
+  --bg-task-page:#fff6f7;
+  --btn-cancel:#E53935;
+  --btn-cancel-h:#C62828;
+  --btn-confirm:#4CAF50;
+  --btn-confirm-h:#388E3C;
+}
+
+.mat-mdc-dialog-surface.mdc-dialog__surface{
+  box-sizing: border-box;
+  margin: 0;
+  background-color: var(--bg-modal);
+  border-radius: 30px;
+}
+
